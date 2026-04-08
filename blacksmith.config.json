@@ -1,0 +1,10 @@
+{
+  "name": "flowdesk",
+  "version": "0.1.0",
+  "backend": {
+    "port": 8000
+  },
+  "frontend": {
+    "port": 5176
+  }
+}

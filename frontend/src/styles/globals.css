@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Light mode ─────────────────────────────────────────────────────────── */
+:root {
+  --background: 0 0% 100%;
+  --foreground: 336 12% 8%;           /* matches gray.900 */
+
+  --card: 0 0% 100%;
+  --card-foreground: 336 12% 8%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 336 12% 8%;
+
+  --primary: 330 71% 48%;             /* deep rose */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 336 15% 95%;           /* matches gray.100 */
+  --secondary-foreground: 336 12% 8%;
+
+  --muted: 336 15% 96%;               /* matches gray.50 */
+  --muted-foreground: 336 4% 44%;     /* matches gray.500 */
+
+  --accent: 336 10% 90%;              /* matches gray.200 */
+  --accent-foreground: 336 12% 8%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 336 10% 90%;              /* matches gray.200 */
+  --input: 336 10% 90%;
+  --ring: 330 71% 48%;
+  --radius: 0.625rem;
+}
+
+/* ── Dark mode (Chakra applies .chakra-ui-dark on <html>) ────────────────── */
+.chakra-ui-dark {
+  --background: 336 17% 5%;           /* matches gray.950 */
+  --foreground: 336 15% 97%;          /* matches gray.50 */
+
+  --card: 336 12% 8%;                 /* matches gray.900 */
+  --card-foreground: 336 15% 97%;
+
+  --popover: 336 12% 8%;
+  --popover-foreground: 336 15% 97%;
+
+  --primary: 330 65% 65%;             /* lighter rose on dark bg */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 336 8% 13%;            /* matches gray.800 */
+  --secondary-foreground: 336 5% 62%;
+
+  --muted: 336 8% 13%;                /* matches gray.800 */
+  --muted-foreground: 336 5% 62%;     /* matches gray.400 */
+
+  --accent: 336 5% 19%;               /* matches gray.700 */
+  --accent-foreground: 336 5% 62%;
+
+  --destructive: 0 63% 41%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 336 5% 19%;               /* matches gray.700 */
+  --input: 336 5% 19%;
+  --ring: 330 65% 65%;
+}
